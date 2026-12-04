@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><style>
+  .in { animation: up .8s cubic-bezier(.2,.7,.2,1) backwards; }
+  @keyframes up { from { opacity:0; transform: translateY(10px); } }
+  .bar { transform-box: fill-box; transform-origin: left; animation: grow 1.4s cubic-bezier(.2,.7,.2,1) backwards; }
+  @keyframes grow { from { transform: scaleX(0); } }
+</style><rect width="1200" height="96" rx="16" fill="#0a1310"/>
+<rect x=".5" y=".5" width="1199" height="95" rx="16" fill="none" stroke="#1f3a30"/>
+<g class="in">
+  <text x="36" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#d9a441" letter-spacing="3">01</text>
+  <text x="84" y="61" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#efe9dc">Software Engineering</text>
+</g>
+<line x1="502" x2="1164" y1="50" y2="50" stroke="#1f3a30" stroke-width="1.5"/>
+<line x1="502" x2="1164" y1="50" y2="50" stroke="#d9a441" stroke-width="1.5" class="bar" opacity=".8"/>
+<text x="1164" y="78" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8ea398" letter-spacing="2">DESIGNED · BUILT · DEPLOYED END TO END</text></svg>
