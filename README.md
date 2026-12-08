@@ -1,14 +1,27 @@
-<img src="assets/header.svg" width="100%" alt="Otanazarov Asilbek (Alan, 박서준) — Full-Stack, DevOps, Agentic Developer and AI Engineer, from Uzbekistan, now in Gyeonggi-do." />
+<img src="assets/header.svg" width="100%" alt="Otanazarov Asilbek (Alan, 박서준) — Full-Stack, DevOps, Agentic Developer and AI Engineer, from Uzbekistan, now in Seoul." />
 
-```ts
-const alan = {
-  basedIn: "Gyeonggi-do, South Korea",        // from Uzbekistan 🇺🇿
-  builds:  "platforms end to end — API, UI, database and the server",
-  ai:      ["QLoRA fine-tuning", "RAG", "YOLO computer vision"],
-  speaks:  ["Uzbek", "Korean (TOPIK 6)", "English"],
-  fuel:    "coffee ☕ · nature 🌲",
-};
-```
+<table>
+<tr>
+<td width="210"><b>📍 Based in</b></td>
+<td width="636">Seoul, South Korea &nbsp;·&nbsp; from Uzbekistan 🇺🇿</td>
+</tr>
+<tr>
+<td width="210"><b>🧱 I build</b></td>
+<td width="636">Platforms end to end: API, UI, database and the server</td>
+</tr>
+<tr>
+<td width="210"><b>🧠 In AI</b></td>
+<td width="636">QLoRA fine-tuning &nbsp;·&nbsp; RAG &nbsp;·&nbsp; YOLO computer vision</td>
+</tr>
+<tr>
+<td width="210"><b>🗣️ I speak</b></td>
+<td width="636">Uzbek &nbsp;·&nbsp; Korean (TOPIK 6) &nbsp;·&nbsp; English</td>
+</tr>
+<tr>
+<td width="210"><b>☕ Fuel</b></td>
+<td width="636">Coffee &nbsp;·&nbsp; nature 🌲</td>
+</tr>
+</table>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -18,32 +31,32 @@ const alan = {
 
 <table>
 <tr>
-<td width="190"><b>🎨 Frontend</b></td>
-<td><img src="assets/stack/typescript.svg" title="TypeScript" alt="TypeScript" height="38" /> &nbsp;<img src="assets/stack/javascript.svg" title="JavaScript" alt="JavaScript" height="38" /> &nbsp;<img src="assets/stack/html5.svg" title="HTML5" alt="HTML5" height="38" /> &nbsp;<img src="assets/stack/css3.svg" title="CSS3" alt="CSS3" height="38" /> &nbsp;<img src="assets/stack/react.svg" title="React" alt="React" height="38" /> &nbsp;<img src="assets/stack/nextjs.svg" title="Next.js" alt="Next.js" height="38" /> &nbsp;<img src="assets/stack/redux.svg" title="Redux Toolkit" alt="Redux Toolkit" height="38" /> &nbsp;<img src="assets/stack/apollo.svg" title="Apollo Client" alt="Apollo Client" height="38" /> &nbsp;<img src="assets/stack/materialui.svg" title="MUI" alt="MUI" height="38" /> &nbsp;<img src="assets/stack/sass.svg" title="Sass / SCSS" alt="Sass / SCSS" height="38" /> &nbsp;<img src="assets/stack/bootstrap.svg" title="Bootstrap" alt="Bootstrap" height="38" /> &nbsp;<img src="assets/stack/reactrouter.svg" title="React Router" alt="React Router" height="38" /> &nbsp;<img src="assets/stack/axios.svg" title="Axios" alt="Axios" height="38" /></td>
+<td width="210"><b>🎨 Frontend</b></td>
+<td width="636"><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/typescript.svg" height="36" alt="TypeScript" title="TypeScript" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/javascript.svg" height="36" alt="JavaScript" title="JavaScript" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/html.svg" height="36" alt="HTML5" title="HTML5" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/css.svg" height="36" alt="CSS3" title="CSS3" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/react-dark.svg" height="36" alt="React" title="React" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/nextjs-dark.svg" height="36" alt="Next.js" title="Next.js" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/redux.svg" height="36" alt="Redux Toolkit" title="Redux Toolkit" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/apollo.svg" height="36" alt="Apollo Client" title="Apollo Client" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/materialui-dark.svg" height="36" alt="MUI" title="MUI" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/sass.svg" height="36" alt="Sass / SCSS" title="Sass / SCSS" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/bootstrap.svg" height="36" alt="Bootstrap" title="Bootstrap" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/reactrouter-dark.svg" height="36" alt="React Router" title="React Router" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/axios-dark.svg" height="36" alt="Axios" title="Axios" /></td>
 </tr>
 <tr>
-<td width="190"><b>⚙️ Backend</b></td>
-<td><img src="assets/stack/nodejs.svg" title="Node.js" alt="Node.js" height="38" /> &nbsp;<img src="assets/stack/nestjs.svg" title="NestJS" alt="NestJS" height="38" /> &nbsp;<img src="assets/stack/express.svg" title="Express" alt="Express" height="38" /> &nbsp;<img src="assets/stack/graphql.svg" title="GraphQL" alt="GraphQL" height="38" /> &nbsp;<img src="assets/stack/socketio.svg" title="Socket.IO / WebSocket" alt="Socket.IO / WebSocket" height="38" /> &nbsp;<img src="assets/stack/jwt.svg" title="JWT · Google OAuth" alt="JWT · Google OAuth" height="38" /> &nbsp;<img src="assets/stack/ejs.svg" title="EJS" alt="EJS" height="38" /> &nbsp;<img src="assets/stack/fastapi.svg" title="FastAPI" alt="FastAPI" height="38" /> &nbsp;<img src="assets/stack/django.svg" title="Django" alt="Django" height="38" /> &nbsp;<img src="assets/stack/flask.svg" title="Flask" alt="Flask" height="38" /> &nbsp;<img src="assets/stack/pydantic.svg" title="Pydantic" alt="Pydantic" height="38" /></td>
+<td width="210"><b>⚙️ Backend</b></td>
+<td width="636"><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/nodejs-dark.svg" height="36" alt="Node.js" title="Node.js" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/nestjs-dark.svg" height="36" alt="NestJS" title="NestJS" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/expressjs-dark.svg" height="36" alt="Express" title="Express" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/graphql-dark.svg" height="36" alt="GraphQL" title="GraphQL" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/socketio-dark.svg" height="36" alt="Socket.IO / WebSocket" title="Socket.IO / WebSocket" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/jwt-dark.svg" height="36" alt="JWT · Google OAuth" title="JWT · Google OAuth" /> &nbsp;<img src="assets/icons/ejs.svg" height="36" alt="EJS" title="EJS" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/fastapi.svg" height="36" alt="FastAPI" title="FastAPI" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/django.svg" height="36" alt="Django" title="Django" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/flask.svg" height="36" alt="Flask" title="Flask" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pydantic-dark.svg" height="36" alt="Pydantic" title="Pydantic" /></td>
 </tr>
 <tr>
-<td width="190"><b>🗄️ Data</b></td>
-<td><img src="assets/stack/mongodb.svg" title="MongoDB" alt="MongoDB" height="38" /> &nbsp;<img src="assets/stack/mongoose.svg" title="Mongoose" alt="Mongoose" height="38" /> &nbsp;<img src="assets/stack/qdrant.svg" title="Qdrant (vector DB)" alt="Qdrant (vector DB)" height="38" /></td>
+<td width="210"><b>🗄️ Data</b></td>
+<td width="636"><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/mongodb.svg" height="36" alt="MongoDB" title="MongoDB" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/mongoose.svg" height="36" alt="Mongoose" title="Mongoose" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/qdrant-dark.svg" height="36" alt="Qdrant (vector DB)" title="Qdrant (vector DB)" /></td>
 </tr>
 <tr>
-<td width="190"><b>🚀 DevOps</b></td>
-<td><img src="assets/stack/docker.svg" title="Docker · Docker Compose" alt="Docker · Docker Compose" height="38" /> &nbsp;<img src="assets/stack/kubernetes.svg" title="Kubernetes" alt="Kubernetes" height="38" /> &nbsp;<img src="assets/stack/nginx.svg" title="NGINX" alt="NGINX" height="38" /> &nbsp;<img src="assets/stack/apache.svg" title="Apache HTTP Server" alt="Apache HTTP Server" height="38" /> &nbsp;<img src="assets/stack/linux.svg" title="Linux" alt="Linux" height="38" /> &nbsp;<img src="assets/stack/ubuntu.svg" title="Ubuntu" alt="Ubuntu" height="38" /> &nbsp;<img src="assets/stack/pm2.svg" title="PM2" alt="PM2" height="38" /> &nbsp;<img src="assets/stack/bash.svg" title="Shell deploy scripts" alt="Shell deploy scripts" height="38" /> &nbsp;<img src="assets/stack/firewall.svg" title="Firewall · network security" alt="Firewall · network security" height="38" /> &nbsp;<img src="assets/stack/grafana.svg" title="Grafana" alt="Grafana" height="38" /> &nbsp;<img src="assets/stack/git.svg" title="Git" alt="Git" height="38" /> &nbsp;<img src="assets/stack/github.svg" title="GitHub" alt="GitHub" height="38" /></td>
+<td width="210"><b>🚀 DevOps</b></td>
+<td width="636"><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/docker.svg" height="36" alt="Docker · Docker Compose" title="Docker · Docker Compose" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/kubernetes.svg" height="36" alt="Kubernetes" title="Kubernetes" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/nginx.svg" height="36" alt="NGINX" title="NGINX" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/apache-dark.svg" height="36" alt="Apache HTTP Server" title="Apache HTTP Server" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/linux-dark.svg" height="36" alt="Linux" title="Linux" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/ubuntu.svg" height="36" alt="Ubuntu" title="Ubuntu" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pm2-dark.svg" height="36" alt="PM2" title="PM2" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/bash-dark.svg" height="36" alt="Shell deploy scripts" title="Shell deploy scripts" /> &nbsp;<img src="assets/icons/firewall.svg" height="36" alt="Firewall · network security" title="Firewall · network security" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/grafana-dark.svg" height="36" alt="Grafana" title="Grafana" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/git-dark.svg" height="36" alt="Git" title="Git" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/github-dark.svg" height="36" alt="GitHub" title="GitHub" /></td>
 </tr>
 <tr>
-<td width="190"><b>🤖 Agentic</b></td>
-<td><img src="assets/stack/claude.svg" title="Claude Code" alt="Claude Code" height="38" /> &nbsp;<img src="assets/stack/cursor.svg" title="Cursor" alt="Cursor" height="38" /> &nbsp;<img src="assets/stack/openai.svg" title="ChatGPT · OpenAI" alt="ChatGPT · OpenAI" height="38" /> &nbsp;<img src="assets/stack/markdown.svg" title="CLAUDE.md · AGENTS.md rules" alt="CLAUDE.md · AGENTS.md rules" height="38" /><br><sub>Claude Code · Cursor · ChatGPT · project rules · custom skills · decision logs</sub></td>
+<td width="210"><b>🤖 Agentic</b></td>
+<td width="636"><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/claude-dark.svg" height="36" alt="Claude Code" title="Claude Code" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/cursor-dark.svg" height="36" alt="Cursor" title="Cursor" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/chatgpt-dark.svg" height="36" alt="ChatGPT · OpenAI" title="ChatGPT · OpenAI" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/markdown-dark.svg" height="36" alt="CLAUDE.md · AGENTS.md rules" title="CLAUDE.md · AGENTS.md rules" /><br><sub>Claude Code · Cursor · ChatGPT · project rules · custom skills · decision logs</sub></td>
 </tr>
 <tr>
-<td width="190"><b>🧠 AI & ML</b></td>
-<td><img src="assets/stack/python.svg" title="Python" alt="Python" height="38" /> &nbsp;<img src="assets/stack/machine-learning.svg" title="Machine Learning" alt="Machine Learning" height="38" /> &nbsp;<img src="assets/stack/deep-learning.svg" title="Deep Learning" alt="Deep Learning" height="38" /> &nbsp;<img src="assets/stack/pytorch.svg" title="PyTorch" alt="PyTorch" height="38" /> &nbsp;<img src="assets/stack/opencv.svg" title="OpenCV" alt="OpenCV" height="38" /> &nbsp;<img src="assets/stack/ultralytics.svg" title="Ultralytics YOLO" alt="Ultralytics YOLO" height="38" /> &nbsp;<img src="assets/stack/huggingface.svg" title="Hugging Face · PEFT · TRL" alt="Hugging Face · PEFT · TRL" height="38" /> &nbsp;<img src="assets/stack/ollama.svg" title="Ollama (local LLMs)" alt="Ollama (local LLMs)" height="38" /> &nbsp;<img src="assets/stack/numpy.svg" title="NumPy" alt="NumPy" height="38" /> &nbsp;<img src="assets/stack/pandas.svg" title="pandas" alt="pandas" height="38" /> &nbsp;<img src="assets/stack/matplotlib.svg" title="Matplotlib" alt="Matplotlib" height="38" /> &nbsp;<img src="assets/stack/jupyter.svg" title="Jupyter" alt="Jupyter" height="38" /> &nbsp;<img src="assets/stack/googlecolab.svg" title="Google Colab" alt="Google Colab" height="38" /> &nbsp;<img src="assets/stack/kaggle.svg" title="Kaggle" alt="Kaggle" height="38" /></td>
+<td width="210"><b>🧠 AI & ML</b></td>
+<td width="636"><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/python-dark.svg" height="36" alt="Python" title="Python" /> &nbsp;<img src="assets/icons/machine-learning.svg" height="36" alt="Machine Learning" title="Machine Learning" /> &nbsp;<img src="assets/icons/deep-learning.svg" height="36" alt="Deep Learning" title="Deep Learning" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pytorch-dark.svg" height="36" alt="PyTorch" title="PyTorch" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/opencv-dark.svg" height="36" alt="OpenCV" title="OpenCV" /> &nbsp;<img src="assets/icons/yolo.svg" height="36" alt="Ultralytics YOLO" title="Ultralytics YOLO" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/huggingface-dark.svg" height="36" alt="Hugging Face · PEFT · TRL" title="Hugging Face · PEFT · TRL" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/ollama-dark.svg" height="36" alt="Ollama (local LLMs)" title="Ollama (local LLMs)" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/numpy-dark.svg" height="36" alt="NumPy" title="NumPy" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pandas-dark.svg" height="36" alt="pandas" title="pandas" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/matplotlib-dark.svg" height="36" alt="Matplotlib" title="Matplotlib" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/jupyter-dark.svg" height="36" alt="Jupyter" title="Jupyter" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/googlecolab-dark.svg" height="36" alt="Google Colab" title="Google Colab" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/kaggle-dark.svg" height="36" alt="Kaggle" title="Kaggle" /></td>
 </tr>
 <tr>
-<td width="190"><b>🧰 Tools</b></td>
-<td><img src="assets/stack/vscode.svg" title="VS Code" alt="VS Code" height="38" /> &nbsp;<img src="assets/stack/yarn.svg" title="Yarn" alt="Yarn" height="38" /> &nbsp;<img src="assets/stack/npm.svg" title="npm" alt="npm" height="38" /> &nbsp;<img src="assets/stack/jest.svg" title="Jest · Supertest" alt="Jest · Supertest" height="38" /> &nbsp;<img src="assets/stack/eslint.svg" title="ESLint" alt="ESLint" height="38" /> &nbsp;<img src="assets/stack/prettier.svg" title="Prettier" alt="Prettier" height="38" /></td>
+<td width="210"><b>🧰 Tools</b></td>
+<td width="636"><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/vscode-dark.svg" height="36" alt="VS Code" title="VS Code" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/yarn-dark.svg" height="36" alt="Yarn" title="Yarn" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/npm-dark.svg" height="36" alt="npm" title="npm" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/jest.svg" height="36" alt="Jest · Supertest" title="Jest · Supertest" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/eslint-dark.svg" height="36" alt="ESLint" title="ESLint" /> &nbsp;<img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/prettier-dark.svg" height="36" alt="Prettier" title="Prettier" /></td>
 </tr>
 </table>
 
@@ -123,17 +136,27 @@ const alan = {
 
 <table>
   <tr>
-    <td align="center" width="25%">🗄️<br><b>Server owns the rules</b><br><sub>Never trust the client</sub></td>
-    <td align="center" width="25%">🪜<br><b>Small, checked steps</b><br><sub>Big changes ship in layers</sub></td>
-    <td align="center" width="25%">🌙<br><b>Heavy jobs run apart</b><br><sub>A batch server, not the API</sub></td>
-    <td align="center" width="25%">📓<br><b>Agents need rules</b><br><sub>Clear rules + a decision log</sub></td>
+    <td align="center" valign="top" width="415">🗄️<br><b>Server owns the rules</b><br><sub>Never trust the client</sub></td>
+    <td align="center" valign="top" width="415">🪜<br><b>Small, checked steps</b><br><sub>Big changes ship in layers</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="415">🌙<br><b>Heavy jobs run apart</b><br><sub>A batch server, not the API</sub></td>
+    <td align="center" valign="top" width="415">📓<br><b>Agents need rules</b><br><sub>Clear rules + a decision log</sub></td>
   </tr>
 </table>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 🛤️ Journey
+## 📬 Contact
 
-<img src="assets/journey.svg" width="100%" alt="2022 Daegu Haany University · 2023 Unical, Backend Developer · 2024 IT Investments Center, Full-Stack Developer · 2025 Ambolt AI, Full-Stack & AI Engineer · 2025 TOPIK II Level 6 · Next: your team" />
+<p align="center">
+  <a href="mailto:asilbekotanazarov05@gmail.com"><img src="https://img.shields.io/badge/Gmail-Write_to_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Gmail" /></a>
+  &nbsp;
+  <a href="https://github.com/asilbek1301"><img src="https://img.shields.io/badge/GitHub-asilbek1301-24292F?style=for-the-badge&logo=github&logoColor=white" height="32" alt="GitHub" /></a>
+  &nbsp;
+  <a href="http://la-memoria.io/"><img src="https://img.shields.io/badge/Live_work-La_Memoria-2E9E6E?style=for-the-badge&logo=googlechrome&logoColor=white" height="32" alt="La Memoria" /></a>
+</p>
 
-<p align="center"><sub>Open to Full-Stack & AI roles in Korea 🤝</sub></p>
+<p align="center">
+  <sub>Open to Full-Stack &amp; AI roles in Korea 🤝 &nbsp;·&nbsp; 한국 내 풀스택 · AI 포지션 환영합니다</sub>
+</p>
