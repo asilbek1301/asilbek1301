@@ -70,7 +70,7 @@ const alan = {
       <sub>Catalog · cart · order tracking<br>loyalty points<br>admin panel for the owner</sub><br><br>
       <code>6.1k LOC · 24 routes</code><br><br>
       <sub><i>React · Redux · Express<br>MongoDB · PM2</i></sub><br><br>
-      <a href="http://201.18.219.23:7044/"><img src="https://img.shields.io/badge/Live-1A7F5A?style=flat-square&logo=googlechrome&logoColor=white" alt="Live" /></a>
+      <a href="http://201.18.219.23:7044/"><img src="https://img.shields.io/badge/Live-1A7F5A?style=flat-square&logo=googlechrome&logoColor=white" alt="Live" /></a> <a href="https://github.com/asilbek1301/fioro"><img src="https://img.shields.io/badge/API-24292F?style=flat-square&logo=github&logoColor=white" alt="API" /></a> <a href="https://github.com/asilbek1301/fioro-react"><img src="https://img.shields.io/badge/Web-24292F?style=flat-square&logo=github&logoColor=white" alt="Web" /></a>
     </td>
   </tr>
 </table>
