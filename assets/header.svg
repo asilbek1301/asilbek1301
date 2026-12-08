@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270">
+<defs>
+  <linearGradient id="name" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#C9973A"/>
+    <stop offset="1" stop-color="#2E9E6E"/>
+  </linearGradient>
+</defs>
+<style>
+  .in { animation: in 1s cubic-bezier(.2,.7,.2,1) backwards; }
+  @keyframes in { from { opacity: 0; transform: translateY(8px); } }
+  .route { stroke-dasharray: 2 7; animation: flow 1.4s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -18; } }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; }
+  @keyframes pulse { 0% { transform: scale(1); opacity: .8; } 70%, 100% { transform: scale(3); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<path d="M190 62 Q450 -10 710 62" fill="none" stroke="#C9973A" stroke-width="1.5" class="route" opacity=".8"/>
+<circle cx="190" cy="62" r="3.5" fill="#7D8590"/>
+<circle cx="710" cy="62" r="3.5" fill="#2E9E6E"/>
+<circle cx="710" cy="62" r="3.5" fill="#2E9E6E" class="pulse"/>
+<circle r="4" fill="#C9973A">
+  <animateMotion dur="6s" repeatCount="indefinite" path="M190 62 Q450 -10 710 62" keyPoints="0;1;1" keyTimes="0;.75;1" calcMode="linear"/>
+  <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.7;.75;1" dur="6s" repeatCount="indefinite"/>
+</circle>
+<text x="190" y="86" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#7D8590">TASHKENT</text>
+<text x="710" y="86" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#2E9E6E">GYEONGGI-DO</text>
+<g class="in" style="animation-delay:.1s">
+  <text x="450" y="146" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="56" font-weight="800" letter-spacing="-0.6" fill="url(#name)">Otanazarov Asilbek</text>
+</g>
+<g class="in" style="animation-delay:.3s">
+  <text x="450" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#7D8590">ALAN  ·  박서준</text>
+</g>
+<g class="in" style="animation-delay:.5s"><rect x="162.8" y="206" width="126.0" height="34" rx="17" fill="none" stroke="#7D8590" stroke-opacity=".45"/>
+<circle cx="180.8" cy="223" r="3.5" fill="#C9973A"/>
+<text x="190.8" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="600" fill="#8B949E">Full-Stack</text><rect x="300.8" y="206" width="91.6" height="34" rx="17" fill="none" stroke="#7D8590" stroke-opacity=".45"/>
+<circle cx="318.8" cy="223" r="3.5" fill="#C9973A"/>
+<text x="328.8" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="600" fill="#8B949E">DevOps</text><rect x="404.4" y="206" width="186.2" height="34" rx="17" fill="none" stroke="#7D8590" stroke-opacity=".45"/>
+<circle cx="422.4" cy="223" r="3.5" fill="#C9973A"/>
+<text x="432.4" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="600" fill="#8B949E">Agentic Developer</text><rect x="602.6" y="206" width="134.6" height="34" rx="17" fill="none" stroke="#7D8590" stroke-opacity=".45"/>
+<circle cx="620.6" cy="223" r="3.5" fill="#C9973A"/>
+<text x="630.6" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="600" fill="#8B949E">AI Engineer</text></g></svg>

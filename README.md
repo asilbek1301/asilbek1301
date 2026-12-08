@@ -1,270 +1,139 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Alan (Otanazarov Asilbek, 박서준). Full-Stack, DevOps, Agentic and AI engineer based in Gyeonggi-do, Korea." />
-</p>
+<img src="assets/header.svg" width="100%" alt="Otanazarov Asilbek (Alan, 박서준) — Full-Stack, DevOps, Agentic Developer and AI Engineer, from Tashkent, now in Gyeonggi-do." />
 
-<br>
+```ts
+const alan = {
+  basedIn: "Gyeonggi-do, South Korea",        // from Tashkent, Uzbekistan 🇺🇿
+  builds:  "platforms end to end — API, UI, database and the server",
+  ai:      ["QLoRA fine-tuning", "RAG", "YOLO computer vision"],
+  speaks:  ["Uzbek", "Korean (TOPIK 6)", "English"],
+  fuel:    "coffee ☕ · nature 🌲",
+};
+```
 
-<img src="assets/h-web.svg" width="100%" alt="01 · Software Engineering" />
-<br><br>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="assets/s-lamemoria.svg" width="100%" alt="La Memoria: 24k lines of TypeScript, 60 GraphQL operations, 12 NestJS modules, 3 languages" />
+## 🧰 Stack
 
-<p>
-<a href="http://la-memoria.io/"><img src="https://img.shields.io/badge/LIVE-la--memoria.io-3f9a76?style=for-the-badge&labelColor=0a1310" alt="LIVE la-memoria.io" /></a>
-<a href="https://github.com/asilbek1301/la-memoria"><img src="https://img.shields.io/badge/CODE-api-1f3a30?style=for-the-badge&labelColor=0a1310&logo=github&logoColor=efe9dc" alt="CODE api" /></a>
-<a href="https://github.com/asilbek1301/la-memoria-next"><img src="https://img.shields.io/badge/CODE-web-1f3a30?style=for-the-badge&labelColor=0a1310&logo=github&logoColor=efe9dc" alt="CODE web" /></a>
-</p>
-
-Planning a pre-wedding photoshoot in Korea means messaging studio after studio to ask about prices. **La Memoria puts it all in one place:** studios list Pearl, Gold and Diamond packages with clear prices, and couples filter by city and style, read reviews and reserve a date in a few steps. I designed and built it end to end.
+<sub>Hover over an icon to see its name.</sub>
 
 <table>
+<tr>
+<td width="190"><b>🎨 Frontend</b></td>
+<td><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/typescript.svg" title="TypeScript" alt="TypeScript" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/javascript.svg" title="JavaScript" alt="JavaScript" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/html.svg" title="HTML5" alt="HTML5" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/css.svg" title="CSS3" alt="CSS3" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/react-dark.svg" title="React" alt="React" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/nextjs-dark.svg" title="Next.js" alt="Next.js" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/redux.svg" title="Redux Toolkit" alt="Redux Toolkit" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/apollo.svg" title="Apollo Client" alt="Apollo Client" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/materialui-dark.svg" title="MUI" alt="MUI" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/sass.svg" title="Sass / SCSS" alt="Sass / SCSS" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/styledcomponents.svg" title="Styled Components" alt="Styled Components" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/reactrouter-dark.svg" title="React Router" alt="React Router" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/axios-dark.svg" title="Axios" alt="Axios" height="40" /></td>
+</tr>
+<tr>
+<td width="190"><b>⚙️ Backend</b></td>
+<td><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/nodejs-dark.svg" title="Node.js" alt="Node.js" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/nestjs-dark.svg" title="NestJS" alt="NestJS" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/expressjs-dark.svg" title="Express" alt="Express" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/graphql-dark.svg" title="GraphQL" alt="GraphQL" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/socketio-dark.svg" title="Socket.IO / WebSocket" alt="Socket.IO / WebSocket" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/jwt-dark.svg" title="JWT · Google OAuth" alt="JWT · Google OAuth" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/ejs-dark.svg" title="EJS" alt="EJS" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/fastapi.svg" title="FastAPI" alt="FastAPI" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pydantic-dark.svg" title="Pydantic" alt="Pydantic" height="40" /></td>
+</tr>
+<tr>
+<td width="190"><b>🗄️ Data</b></td>
+<td><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/mongodb.svg" title="MongoDB" alt="MongoDB" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/mongoose.svg" title="Mongoose" alt="Mongoose" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/qdrant-dark.svg" title="Qdrant (vector DB)" alt="Qdrant (vector DB)" height="40" /></td>
+</tr>
+<tr>
+<td width="190"><b>🚀 DevOps</b></td>
+<td><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/docker.svg" title="Docker · Docker Compose" alt="Docker · Docker Compose" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/nginx.svg" title="NGINX" alt="NGINX" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/linux-dark.svg" title="Linux" alt="Linux" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/ubuntu.svg" title="Ubuntu" alt="Ubuntu" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pm2-dark.svg" title="PM2" alt="PM2" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/bash-dark.svg" title="Shell deploy scripts" alt="Shell deploy scripts" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/git-dark.svg" title="Git" alt="Git" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/github-dark.svg" title="GitHub" alt="GitHub" height="40" /></td>
+</tr>
+<tr>
+<td width="190"><b>🤖 Agentic</b></td>
+<td><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/claude-dark.svg" title="Claude Code" alt="Claude Code" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/markdown-dark.svg" title="CLAUDE.md · AGENTS.md rules" alt="CLAUDE.md · AGENTS.md rules" height="40" /><br><sub>Claude Code · project rules · custom skills · decision logs</sub></td>
+</tr>
+<tr>
+<td width="190"><b>🧠 AI & ML</b></td>
+<td><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/python-dark.svg" title="Python" alt="Python" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pytorch-dark.svg" title="PyTorch" alt="PyTorch" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/opencv-dark.svg" title="OpenCV" alt="OpenCV" height="40" /> <img src="assets/icons/yolo.svg" title="Ultralytics YOLO" alt="Ultralytics YOLO" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/huggingface-dark.svg" title="Hugging Face · PEFT · TRL" alt="Hugging Face · PEFT · TRL" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/numpy-dark.svg" title="NumPy" alt="NumPy" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/pandas-dark.svg" title="pandas" alt="pandas" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/matplotlib-dark.svg" title="Matplotlib" alt="Matplotlib" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/jupyter-dark.svg" title="Jupyter" alt="Jupyter" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/googlecolab-dark.svg" title="Google Colab" alt="Google Colab" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/kaggle-dark.svg" title="Kaggle" alt="Kaggle" height="40" /></td>
+</tr>
+<tr>
+<td width="190"><b>🧰 Tools</b></td>
+<td><img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/vscode-dark.svg" title="VS Code" alt="VS Code" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/yarn-dark.svg" title="Yarn" alt="Yarn" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/npm-dark.svg" title="npm" alt="npm" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/jest.svg" title="Jest · Supertest" alt="Jest · Supertest" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/eslint-dark.svg" title="ESLint" alt="ESLint" height="40" /> <img src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@1c213fa/assets/prettier-dark.svg" title="Prettier" alt="Prettier" height="40" /></td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🚀 Projects
+
+<table>
+  <tr><th colspan="2">🌐 Products · built and deployed end to end</th></tr>
   <tr>
-    <td valign="top" width="50%"><b>What it does</b>
-      <ul>
-      <li>Sign-up with JWT and Google OAuth</li>
-      <li>Three roles: Couple, Studio and Admin</li>
-      <li>Search and filters by city, style and price</li>
-      <li>Reservation requests confirmed by the studio</li>
-      <li>Real-time chat and notifications</li>
-      <li>Likes, follows and comments</li>
-      <li>Nightly ranking of packages and studios</li>
-      </ul>
+    <td align="center" valign="top" width="415">
+      <h3>💍</h3>
+      <a href="http://la-memoria.io/"><b>La Memoria</b></a><br>
+      <sub><b>Wedding photoshoot studio platform</b></sub><br><br>
+      <sub>Couples compare studio packages,<br>chat live and reserve a date<br>EN · KO · RU</sub><br><br>
+      <code>24k LOC · 60 GraphQL ops</code><br><br>
+      <sub><i>NestJS · GraphQL · Next.js<br>MongoDB · Docker · NGINX</i></sub><br><br>
+      <a href="http://la-memoria.io/"><img src="https://img.shields.io/badge/Live-1A7F5A?style=flat-square&logo=googlechrome&logoColor=white" alt="Live" /></a> <a href="https://github.com/asilbek1301/la-memoria"><img src="https://img.shields.io/badge/API-24292F?style=flat-square&logo=github&logoColor=white" alt="API" /></a> <a href="https://github.com/asilbek1301/la-memoria-next"><img src="https://img.shields.io/badge/Web-24292F?style=flat-square&logo=github&logoColor=white" alt="Web" /></a>
     </td>
-    <td valign="top" width="50%"><b>How it's built</b>
-      <ul>
-      <li>NestJS + GraphQL monorepo: API server and batch server</li>
-      <li>Role-based guards and DTO validation on every input</li>
-      <li>Server-side state machine: only valid reservation status changes</li>
-      <li>Batch server ranks everything at 01:00, away from the API</li>
-      <li>Next.js + Apollo Client with cached queries, i18n in EN / KO / RU</li>
-      <li>Docker Compose behind NGINX on a Linux server</li>
-      </ul>
+    <td align="center" valign="top" width="415">
+      <h3>👗</h3>
+      <a href="http://201.18.219.23:7044/"><b>Fioro</b></a><br>
+      <sub><b>Fashion e-commerce platform</b></sub><br><br>
+      <sub>Catalog · cart · order tracking<br>loyalty points<br>admin panel for the owner</sub><br><br>
+      <code>6.1k LOC · 24 routes</code><br><br>
+      <sub><i>React · Redux · Express<br>MongoDB · PM2</i></sub><br><br>
+      <a href="http://201.18.219.23:7044/"><img src="https://img.shields.io/badge/Live-1A7F5A?style=flat-square&logo=googlechrome&logoColor=white" alt="Live" /></a>
     </td>
   </tr>
 </table>
 
-<p>
-  <img src="https://img.shields.io/badge/NestJS-0f1d18?style=flat-square&logo=nestjs&logoColor=d9a441" alt="NestJS" />
-  <img src="https://img.shields.io/badge/GraphQL-0f1d18?style=flat-square&logo=graphql&logoColor=d9a441" alt="GraphQL" />
-  <img src="https://img.shields.io/badge/MongoDB-0f1d18?style=flat-square&logo=mongodb&logoColor=d9a441" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Next.js-0f1d18?style=flat-square&logo=nextdotjs&logoColor=d9a441" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Apollo-0f1d18?style=flat-square&logo=apollographql&logoColor=d9a441" alt="Apollo" />
-  <img src="https://img.shields.io/badge/MUI-0f1d18?style=flat-square&logo=mui&logoColor=d9a441" alt="MUI" />
-  <img src="https://img.shields.io/badge/SCSS-0f1d18?style=flat-square&logo=sass&logoColor=d9a441" alt="SCSS" />
-  <img src="https://img.shields.io/badge/i18next-0f1d18?style=flat-square&logo=i18next&logoColor=d9a441" alt="i18next" />
-  <img src="https://img.shields.io/badge/Socket.IO-0f1d18?style=flat-square&logo=socketdotio&logoColor=d9a441" alt="Socket.IO" />
-  <img src="https://img.shields.io/badge/Docker-0f1d18?style=flat-square&logo=docker&logoColor=d9a441" alt="Docker" />
-  <img src="https://img.shields.io/badge/NGINX-0f1d18?style=flat-square&logo=nginx&logoColor=d9a441" alt="NGINX" />
-</p>
-
-<br>
-
-<img src="assets/s-fioro.svg" width="100%" alt="Fioro: 6.1k lines of TypeScript, 24 routes, 5 store screens, 7 admin pages" />
-
-<p>
-<a href="http://201.18.219.23:7044/"><img src="https://img.shields.io/badge/LIVE-store-3f9a76?style=for-the-badge&labelColor=0a1310" alt="LIVE store" /></a>
-</p>
-
-Small clothing shops often sell through social media posts and DMs, so customers can't see what's in stock or follow their order. **Fioro gives the shop one clean online store**, and gives the owner an admin panel to run it.
-
 <table>
+  <tr><th colspan="4">🧠 AI · from training to serving</th></tr>
   <tr>
-    <td valign="top" width="50%"><b>What it does</b>
-      <ul>
-      <li>5 categories with search by name</li>
-      <li>Product pages with up to 5 photos, size and color</li>
-      <li>Cart that survives a refresh; free shipping from ₩50,000</li>
-      <li>Order tracking: Paused → In process → Finished</li>
-      <li>Loyalty points for members</li>
-      <li>Size rules: clothes XS–XXL, shoes 245–275 mm</li>
-      </ul>
+    <td align="center" valign="top" width="207">
+      <h3>🦙</h3>
+      <a href="https://github.com/asilbek1301/jaydariGPT"><b>JaydariGPT</b></a><br>
+      <sub><b>My own LLM</b></sub><br><br>
+      <sub>TinyLlama 1.1B<br>QLoRA on a free T4</sub><br><br>
+      <code>0.1% trained</code><br><br>
+      <sub><i>PyTorch · PEFT · TRL</i></sub><br><br>
+      <a href="https://github.com/asilbek1301/jaydariGPT"><img src="https://img.shields.io/badge/Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
     </td>
-    <td valign="top" width="50%"><b>How it's built</b>
-      <ul>
-      <li>Express + TypeScript: Router → Controller → Service → Model</li>
-      <li>One codebase serves the REST API and the EJS admin panel</li>
-      <li>JWT cookies for customers, MongoDB sessions for admins</li>
-      <li>React 18 storefront with Redux Toolkit and MUI</li>
-      <li>Image uploads with Multer, request logs with Morgan</li>
-      <li>Deployed with PM2 and a shell deploy script</li>
-      </ul>
+    <td align="center" valign="top" width="207">
+      <h3>🔎</h3>
+      <a href="https://github.com/asilbek1301/jaydari_rag"><b>Jaydari RAG</b></a><br>
+      <sub><b>Codebase Q&amp;A</b></sub><br><br>
+      <sub>Answers with sources<br>or “not in the docs”</sub><br><br>
+      <code>Qdrant · top-5</code><br><br>
+      <sub><i>FastAPI · MiniLM</i></sub><br><br>
+      <a href="https://github.com/asilbek1301/jaydari_rag"><img src="https://img.shields.io/badge/Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+    <td align="center" valign="top" width="207">
+      <h3>🍎</h3>
+      <a href="https://github.com/asilbek1301/fresh_scan"><b>FreshScan</b></a><br>
+      <sub><b>Fresh or rotten fruit</b></sub><br><br>
+      <sub>Keep it or compost it<br>13.6k images · 6 classes</sub><br><br>
+      <code>100% test acc.</code><br><br>
+      <sub><i>YOLOv8 · PyTorch</i></sub><br><br>
+      <a href="https://github.com/asilbek1301/fresh_scan"><img src="https://img.shields.io/badge/Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+    <td align="center" valign="top" width="207">
+      <h3>🎥</h3>
+      <a href="https://github.com/asilbek1301/computer_vision"><b>Real-time Vision</b></a><br>
+      <sub><b>Live webcam AI</b></sub><br><br>
+      <sub>Pixel masks for 80 classes<br>face &amp; eye detection</sub><br><br>
+      <code>real-time</code><br><br>
+      <sub><i>YOLO-seg · OpenCV</i></sub><br><br>
+      <a href="https://github.com/asilbek1301/computer_vision"><img src="https://img.shields.io/badge/Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
     </td>
   </tr>
 </table>
 
-<p>
-  <img src="https://img.shields.io/badge/React-0f1d18?style=flat-square&logo=react&logoColor=d9a441" alt="React" />
-  <img src="https://img.shields.io/badge/Redux_Toolkit-0f1d18?style=flat-square&logo=redux&logoColor=d9a441" alt="Redux Toolkit" />
-  <img src="https://img.shields.io/badge/TypeScript-0f1d18?style=flat-square&logo=typescript&logoColor=d9a441" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Express-0f1d18?style=flat-square&logo=express&logoColor=d9a441" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-0f1d18?style=flat-square&logo=mongodb&logoColor=d9a441" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MUI-0f1d18?style=flat-square&logo=mui&logoColor=d9a441" alt="MUI" />
-  <img src="https://img.shields.io/badge/PM2-0f1d18?style=flat-square&logo=pm2&logoColor=d9a441" alt="PM2" />
-  <img src="https://img.shields.io/badge/Linux-0f1d18?style=flat-square&logo=linux&logoColor=d9a441" alt="Linux" />
-</p>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<br>
-
-<img src="assets/h-ai.svg" width="100%" alt="02 · AI Engineering" />
-<br><br>
-
-<img src="assets/s-jaydarigpt.svg" width="100%" alt="JaydariGPT: 1.1B parameters at 4-bit, 0.1% of weights trained, 2.2 MB adapter, loss 1.52 to 1.16" />
-
-<p>
-<a href="https://github.com/asilbek1301/jaydariGPT"><img src="https://img.shields.io/badge/CODE-jaydariGPT-1f3a30?style=for-the-badge&labelColor=0a1310&logo=github&logoColor=efe9dc" alt="CODE jaydariGPT" /></a>
-</p>
-
-**I fine-tuned TinyLlama 1.1B into an instruction-following model on a free Colab GPU.** The base model is shrunk to 4 bits and frozen. Only a thin LoRA adapter learns, so the whole result fits in 2.2 MB.
+## 🧭 How I work
 
 <table>
   <tr>
-    <td valign="top" width="50%"><b>What it does</b>
-      <ul>
-      <li>Follows instructions instead of asking questions back</li>
-      <li>Trained on 7,000 cleaned Alpaca instructions</li>
-      <li>Token accuracy 61% → 70% after 2 epochs</li>
-      <li>The model that writes answers in Jaydari RAG</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%"><b>How it's built</b>
-      <ul>
-      <li>4-bit NF4 quantization with bitsandbytes, compute in bfloat16</li>
-      <li>LoRA r = 8, α = 16 on <code>q_proj</code> / <code>v_proj</code> in all 22 blocks</li>
-      <li>1.13M trainable of 1.1B weights (0.1%)</li>
-      <li>TRL SFTTrainer, 3,500 steps, lr 5e-5 → 0, on a T4</li>
-      </ul>
-    </td>
+    <td align="center" width="25%">🗄️<br><b>Server owns the rules</b><br><sub>Never trust the client</sub></td>
+    <td align="center" width="25%">🪜<br><b>Small, checked steps</b><br><sub>Big changes ship in layers</sub></td>
+    <td align="center" width="25%">🌙<br><b>Heavy jobs run apart</b><br><sub>A batch server, not the API</sub></td>
+    <td align="center" width="25%">📓<br><b>Agents need rules</b><br><sub>Clear rules + a decision log</sub></td>
   </tr>
 </table>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0f1d18?style=flat-square&logo=python&logoColor=d9a441" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-0f1d18?style=flat-square&logo=pytorch&logoColor=d9a441" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Transformers-0f1d18?style=flat-square&logo=huggingface&logoColor=d9a441" alt="Transformers" />
-  <img src="https://img.shields.io/badge/PEFT-0f1d18?style=flat-square&logo=huggingface&logoColor=d9a441" alt="PEFT" />
-  <img src="https://img.shields.io/badge/TRL-0f1d18?style=flat-square&logo=huggingface&logoColor=d9a441" alt="TRL" />
-  <img src="https://img.shields.io/badge/Colab-0f1d18?style=flat-square&logo=googlecolab&logoColor=d9a441" alt="Colab" />
-</p>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<br>
+## 🛤️ Journey
 
-<img src="assets/s-rag.svg" width="100%" alt="Jaydari RAG: 384-dimension embeddings, 5 nearest chunks, 0.35 minimum score, 151 chunks in the demo index" />
+<img src="assets/journey.svg" width="100%" alt="2022 Daegu Haany University · 2023 Unical, Backend Developer · 2024 IT Investments Center, Full-Stack Developer · 2025 Ambolt AI, Full-Stack & AI Engineer · 2025 TOPIK II Level 6 · Next: your team" />
 
-<p>
-<a href="https://github.com/asilbek1301/jaydari_rag"><img src="https://img.shields.io/badge/CODE-jaydari_rag-1f3a30?style=for-the-badge&labelColor=0a1310&logo=github&logoColor=efe9dc" alt="CODE jaydari_rag" /></a>
-</p>
-
-**A FastAPI service that answers questions about a code project and shows where each answer came from.** When retrieval is weak, it honestly answers "not in the docs" instead of guessing. I also applied it as **Mentora**, an assistant that answers a new teammate's questions from the team's docs.
-
-<table>
-  <tr>
-    <td valign="top" width="50%"><b>What it does</b>
-      <ul>
-      <li><code>POST /ingest-path</code>: turns a project folder into searchable vectors</li>
-      <li><code>POST /query</code>: answers one question with the right code</li>
-      <li>Every answer comes back with its source files and scores</li>
-      <li>Re-ingesting updates chunks instead of duplicating them</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%"><b>How it's built</b>
-      <ul>
-      <li>Code-aware chunking at imports, functions and classes</li>
-      <li>all-MiniLM-L6-v2 embeddings stored in Qdrant (cosine)</li>
-      <li>Stable ids: uuid5(path, index, sha1(text))</li>
-      <li>Uses code only if the question names the project and the best score is ≥ 0.35</li>
-      <li>JaydariGPT generates at temperature 0.2</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0f1d18?style=flat-square&logo=python&logoColor=d9a441" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-0f1d18?style=flat-square&logo=fastapi&logoColor=d9a441" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Pydantic-0f1d18?style=flat-square&logo=pydantic&logoColor=d9a441" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/Qdrant-0f1d18?style=flat-square&logo=qdrant&logoColor=d9a441" alt="Qdrant" />
-  <img src="https://img.shields.io/badge/sentence--transformers-0f1d18?style=flat-square&logo=huggingface&logoColor=d9a441" alt="sentence-transformers" />
-  <img src="https://img.shields.io/badge/PyTorch-0f1d18?style=flat-square&logo=pytorch&logoColor=d9a441" alt="PyTorch" />
-</p>
-
-<br>
-
-<img src="assets/s-freshscan.svg" width="100%" alt="FreshScan: 13.6k training images, 100% test accuracy, 0.4 ms per image, 16 minutes to train" />
-
-<p>
-<a href="https://github.com/asilbek1301/fresh_scan"><img src="https://img.shields.io/badge/CODE-fresh_scan-1f3a30?style=for-the-badge&labelColor=0a1310&logo=github&logoColor=efe9dc" alt="CODE fresh_scan" /></a>
-</p>
-
-**Takes a photo of an apple, banana or orange and says whether it's fresh or rotten**, then recommends what to do: keep it, or put it in the compost bin.
-
-<table>
-  <tr>
-    <td valign="top" width="50%"><b>What it does</b>
-      <ul>
-      <li>6 classes: fresh / rotten × apple, banana, orange</li>
-      <li>Confidence score for every prediction</li>
-      <li>Keep-or-compost recommendation</li>
-      <li>100% on the 2,698-image test set</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%"><b>How it's built</b>
-      <ul>
-      <li>YOLOv8n-cls (1.45M params) fine-tuned from ImageNet weights</li>
-      <li>13,599 Kaggle images at 224 × 224 with RandAugment</li>
-      <li>10 epochs, batch 32, AdamW, lr 0.001</li>
-      <li>Evaluated with top-1 accuracy and a confusion matrix</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0f1d18?style=flat-square&logo=python&logoColor=d9a441" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-0f1d18?style=flat-square&logo=pytorch&logoColor=d9a441" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Ultralytics_YOLOv8-0f1d18?style=flat-square" alt="Ultralytics YOLOv8" />
-  <img src="https://img.shields.io/badge/Kaggle-0f1d18?style=flat-square&logo=kaggle&logoColor=d9a441" alt="Kaggle" />
-  <img src="https://img.shields.io/badge/Colab-0f1d18?style=flat-square&logo=googlecolab&logoColor=d9a441" alt="Colab" />
-</p>
-
-<br>
-
-<img src="assets/s-vision.svg" width="100%" alt="Real-time computer vision: 80 object classes, 3.1M parameters, 2 live detectors" />
-
-<p>
-<a href="https://github.com/asilbek1301/computer_vision"><img src="https://img.shields.io/badge/CODE-computer_vision-1f3a30?style=for-the-badge&labelColor=0a1310&logo=github&logoColor=efe9dc" alt="CODE computer_vision" /></a>
-</p>
-
-<table>
-  <tr>
-    <td valign="top" width="50%"><b>What it does</b>
-      <ul>
-      <li>Colors the exact pixels of every object in a live webcam feed</li>
-      <li>Labels each object with its class and confidence</li>
-      <li>Finds faces and eyes and boxes them in real time</li>
-      <li>Press Q to close the camera safely</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%"><b>How it's built</b>
-      <ul>
-      <li>YOLO26n-seg nano model, 80 COCO classes</li>
-      <li>OpenCV for capture, display and key input</li>
-      <li>Haar cascade classifiers on grayscale frames</li>
-      <li>Each app is one short Python script</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0f1d18?style=flat-square&logo=python&logoColor=d9a441" alt="Python" />
-  <img src="https://img.shields.io/badge/OpenCV-0f1d18?style=flat-square&logo=opencv&logoColor=d9a441" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/YOLO-0f1d18?style=flat-square" alt="YOLO" />
-  <img src="https://img.shields.io/badge/PyTorch-0f1d18?style=flat-square&logo=pytorch&logoColor=d9a441" alt="PyTorch" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="assets/claude-md.svg" width="49%" alt="How I work: business rules on the server, small checked layers, batch jobs apart from the API, agents with clear rules and a decision log" />
-  <img src="assets/path.svg" width="49%" alt="Path: Daegu Haany University, Unical, IT Investments Center, Ambolt AI, TOPIK II Level 6" />
-</p>
+<p align="center"><sub>Open to Full-Stack & AI roles in Korea 🤝</sub></p>
